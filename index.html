@@ -119,9 +119,9 @@ form .actions{display:flex;gap:10px;margin-top:14px}
 <script>
 "use strict";
 var KEY="gagyebu-web-v1";
-var EXP_CATS=["식비","카페","교통","쇼핑","구독료","통장이체"];
+var EXP_CATS=["식비","카페","교통","쇼핑","구독료","통장이체","여가생활"];
 var INC_CATS=["월급","상여","부수입","기타"];
-var COLORS={"식비":"#e8833a","카페":"#a9744f","교통":"#4f8ba9","쇼핑":"#c95d8f","구독료":"#7a6fc0","통장이체":"#3a9e8f"};
+var COLORS={"식비":"#e8833a","카페":"#a9744f","교통":"#4f8ba9","쇼핑":"#c95d8f","구독료":"#7a6fc0","통장이체":"#3a9e8f","여가생활":"#d9a521"};
 function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.entries&&s.subs)return s;}catch(e){}
 return{entries:[],subs:[],suppressed:[]};}
 var state=load();if(!state.suppressed)state.suppressed=[];
